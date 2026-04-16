@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./finance.css">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+
+        <nav class="finance-nav">
+            <div>
+                <h1>Dashoard</h1>
+                <p>Monitor your financial activity and analysis</p>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="Search..." id="search-transactions">
+            </div>
+        </nav>
+
+        <div class="flex-pages">
+            
+            <div class="flex-1">
+                <h2 class="style-h2">Financial Budget Tracker</h2>
+                <div class="finance-category-view">
+                    <div class="finance-view">
+                        <label for="balance">Total Balance</label>
+                        <p id="totalBalance">₦0.00</p>
+                        <div class="flex-span">
+                            <span id="totalDirection">increase since last week</span>
+                            <span id="percentTotal">+0%</span>
+                        </div>
+                    </div>
+                    <div class="finance-view">
+                        <label for="income">Income</label>
+                        <p id="incomeBalance">₦0.00</p>
+                        <div class="flex-span">
+                            <span id="incomeDirection">Income increased by</span>
+                            <span id="percentIncome">+0%</span>
+                        </div>
+                    </div>
+                    <div class="finance-view">
+                        <label for="expense">Expense</label>
+                        <p id="expenseBalance">₦0.00</p>
+                        <div class="flex-span">
+                            <span id="expenseDirection">Income increased by</span>
+                            <span id="percentExpense">+0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="transaction-body">
+                    <h2>Transactions</h2>
+                    <div class="flex-transactions">
+                        <span>Date</span>
+                        <span>Detail</span>
+                        <span>Amount</span>
+                        <span>Category</span>
+                    </div>
+                    <div>
+                        <div class="flex-details">
+                            <span>2026-02-23</span>
+                            <span>Food</span>
+                            <span>₦234.00</span>
+                            <span>Expense</span>
+                        </div>
+                    </div>
+                </div> -->
+
+                <div class="transaction-body">
+                    <h2>Transactions</h2>
+                    <table class="table-container">
+                        <tr>
+                            <th>Date</th>
+                            <th>Details</th>
+                            <th>Amount</th>
+                            <th>Category</th>
+                        </tr>
+                        <!-- <tr>
+                            <td>2026-02-23</td>
+                            <td>Food</td>
+                            <td>₦234.00</td>
+                            <td>Expense</td>
+                        </tr>
+                        <tr>
+                            <td>2026-02-23</td>
+                            <td>Food</td>
+                            <td>₦234.00</td>
+                            <td>Expense</td>
+                        </tr>
+                        <tr>
+                            <td>2026-02-23</td>
+                            <td>Food</td>
+                            <td>₦234.00</td>
+                            <td>Expense</td>
+                        </tr> -->
+                    </table>
+                </div>
+            </div>
+
+            <div class="flex-2">
+                <div class="flex-buttons">
+                    <button id="addFunds">Add Funds</button>
+                    <button id="sendFunds">Send Funds</button>
+                </div>
+
+                <div class="hidden" id="incomeCont">
+                    <div class="add-cont">
+                        <p>Amount: <input type="number" id="addAmount" required placeholder="100"></p> 
+                        <p>Date: <input type="text" id="addDate" required placeholder="YYYY-MM-DD"></p> 
+                        <p>Details: <input type="text" id="addDetails" required placeholder="e.g Salary, gigs, gifts.."></p>
+                        <p>Category: <input type="text" placeholder="Income" id="no-pointers"></p>
+                        <div class="add-button">
+                            <button id="execute1">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden" id="expenseCont">
+                    <div class="add-cont">
+                        <p>Amount: <input type="number" id="sendAmount" required placeholder="100"></p> 
+                        <p>Date: <input type="text" id="sendDate" required placeholder="YYYY-MM-DD"></p> 
+                        <p>Details: <input type="text" id="sendDetails" required placeholder="e.g data, food, Netflix sub.."></p>
+                        <p>Category: <input type="text" placeholder="Expense" id="no-pointers1"></p>
+                        <div class="spend-button">
+                            <button id="execute2">Spend</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Create the pieChart -->
+        <div class="chart-cont">
+            <div class="myPieChart hidden-chart">
+                <canvas id="myChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0"></script>
+<script src="./finance.js"></script>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./notes.css">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+
+        <div class="notes-nav">
+            <div class="flex-elements">
+                <h2>Simple Notes</h2>
+            </div>
+            <div>
+                <input type="text" name="search" id="search" placeholder="Search notes here...">
+            </div>
+        </div>
+    
+        <div class="notes-cont">
+            <div>
+                <div>
+                    <label for="label">Create New Note</label>
+                </div>
+                <div>
+                    <textarea name="textarea" id="textarea" cols="80", rows="4" maxlength="25" placeholder="Write something.."></textarea>
+                </div>
+            </div>
+            <div class="style-btn">
+                <button id="addNote">Add Note</button>
+                <button id="cancelNote">Cancel</button>
+            </div>
+        </div>
+
+        <div class="inversion">
+            <hr>
+            <h1>Notes List</h1>
+            <hr>
+        </div>
+        
+         <!-- // Add a new class to the 'render-results' and show it in JS -->
+        <div class="render-cont">
+            <!-- <div class="render-results">
+                <div class="block-render">
+                    <h2>Home</h2>
+                    <span>Go Home</span>
+                </div>
+                <div class="block-btn">
+                    <button id="editBtn">Edit</button>
+                    <button id="deleteBtn">Delete</button>
+                </div>
+            </div>
+            <div class="render-results">
+                <div class="block-render">
+                    <h2>Home</h2>
+                    <span>Go Home</span>
+                </div>
+                <div class="block-btn">
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </div>
+            </div> -->
+        </div>
+
+    </div>
+</body>
+<script src="./notes.js"></script>
+</html>

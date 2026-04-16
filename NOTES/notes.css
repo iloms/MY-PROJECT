@@ -1,0 +1,159 @@
+*{
+    top: 0;
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+    box-sizing: border-box;
+}
+
+body{
+    padding-top: 65px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.notes-nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(35, 109, 248);
+    color: white;
+    top: 0;
+    padding: 10px;
+    left: 0;
+    right: 0;
+    position: fixed;
+    height: 65px;
+}
+
+.notes-nav .flex-elements{
+    margin-top: 7px;
+}
+
+.flex-elements h2 {
+    font-size: 29px;
+}
+
+.notes-nav input{
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.notes-cont{
+    margin-top: 20px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    width: 740px;
+}
+
+.notes-cont .style-btn{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.notes-cont label{
+    font-size: 23px;
+    font-weight: bolder;
+}
+
+.notes-cont textarea{
+    margin-top: 10px;
+    font-size: 15px;
+    padding: 7px;
+}
+
+.style-btn #addNote{
+    padding: 14px;
+    background-color: blue;
+    color: white;
+    border-style: double;
+    border-width: 2px;
+    border-color: white;
+}
+
+.style-btn #cancelNote{
+    padding: 14px;
+    background-color: rgb(194, 189, 189);
+    color: black;
+}
+
+.style-btn #addNote:hover{
+    background-color: rgb(31, 68, 138);
+}
+
+.style-btn #cancelNote:hover{
+    background-color: gray;
+}
+
+.inversion {
+    margin-block: 10px;
+    text-align: center;
+}
+
+.inversion hr {
+    border-color: rgb(46, 43, 43);
+}
+
+.inversion h1 {
+    padding-block: 20px;
+}
+
+.render-cont {
+    width: auto;
+    margin-inline: 10px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.render-results {
+    background-color: white;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.render-results .block-render{
+    display: block;
+}
+
+.render-results .block-render h2 {
+    font-size: 25px;
+}
+
+.render-results .block-render span {
+    font-size: 20px;
+}
+
+.render-results .block-btn {
+    text-align: center;
+    padding: 10px;
+}
+
+.render-results .block-btn button {
+    padding: 14px;
+}    
+
+.render-results .block-btn #editBtn {
+    background-color: blue;
+    color: white;
+    border-style: double;
+    border-width: 2px;
+    border-color: white;    
+}
+
+.render-results .block-btn #deleteBtn {
+    background-color: red;
+    color: white;    
+}
+
+
+
+
